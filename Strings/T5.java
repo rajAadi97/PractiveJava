@@ -19,6 +19,6 @@ public class T5 {
 
         String str1 = "One";
         String str2 = "oNE";
-        System.out.println(str2.compareTo(str1));
+        System.out.println(str2.compareTo(str1));;
     }
 }
